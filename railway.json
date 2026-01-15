@@ -1,0 +1,13 @@
+{
+  "name": "saiai-backend",
+  "description": "saiAI Video Scene Search API",
+  "repository": "https://github.com/yourusername/saiAI-backend",
+  "buildCommand": "pip install -r requirements.txt",
+  "startCommand": "uvicorn app.main:app --host 0.0.0.0 --port $PORT",
+  "env": [
+    {
+      "key": "PYTHON_VERSION",
+      "value": "3.11"
+    }
+  ]
+}
